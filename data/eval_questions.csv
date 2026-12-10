@@ -1,0 +1,15 @@
+question_id,question,expected_section,why_this_question
+Q01,who gets ent leads w/ 2000+ employees,PB-03,abbreviation (ent) and a number instead of the playbook's wording
+Q02,webnair follow up sequence for attendees,PB-05,typo (webnair) that keyword search cannot match
+Q03,trial signup onbording emails,PB-06,typo (onbording) and run-together word (signup)
+Q04,contact has no consent - can we add them to a nurture?,PB-08,plain question with shared words
+Q05,a COMPETITOR signed up. do we route to sales?,PB-09,shouting case and punctuation
+Q06,agency referal - who owns it,PB-10,typo (referal)
+Q07,industry is N/A on the record. can we still route it,PB-12,placeholder value inside the question
+Q08,what score makes a lead an MQL,PB-02,acronym that appears in two sections
+Q09,existing cust wants to add a second team. put them in nurture?,PB-07,abbreviation (cust)
+Q10,we lost the deal last quarter. when can we email them again,PB-11,different words for the same idea (lost deal vs closed-lost)
+Q11,SLA-2 first touch deadline,PB-04,an exact code that only appears once
+Q12,a uni undergrad filled in the form for coursework,PB-09,meaning only: no shared words with the student rule
+Q13,what discount can reps give on a 3 year contract,ABSTAIN,not covered by the playbook
+Q14,parental leave policy for the SDR team,ABSTAIN,not covered but shares a word (SDR) with routing sections

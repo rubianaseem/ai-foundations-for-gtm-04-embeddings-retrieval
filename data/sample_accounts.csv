@@ -1,0 +1,11 @@
+account_id,account_name,domain,industry,employees,country,lead_source,contact_email,contact_phone,notes
+A-301,Acme Analytics Ltd,acmeanalytics.example,SaaS,420,UK,webnair,priya.raman@acmeanalytics.example,+44 20 7946 0102,attended lifecycle webinar; mktg ops lead wants scoring + routing
+A-302,ACME ANALYTICS LIMITED,acmeanalytics.example,saas,420,United Kingdom,Webinar,PRIYA.RAMAN@ACMEANALYTICS.EXAMPLE,N/A,Webinar attendee - asked about lead scoring
+A-303,Bélanger Logística SA,belanger-logistica.example,Logistics,2600,Spain,Demo request,j.belanger@belanger-logistica.example,,Requested demo for territory routing across 4 regions. Salesforce.
+A-304,Belanger Logistica,belanger-logistica.example,,2600,ES,demo req,,,"call me re: routing demo, ph 0034 911 555 017"
+A-305,Copperleaf Pay,copperleaf.example,fin serv,150,UK,free trial,sam@copperleaf.example,,trial signup; invited 3 teammates
+A-306,Riverside University,riverside-uni.example,Education,N/A,UK,Content download,student.k@riverside-uni.example,,Student - downloading for my dissertation on marketing automation
+A-307,Hollow Oak Partners,hollowoak.example,-,unknown,UK,Partner referral,,,Referred by agency partner Orbit Digital
+A-308,Zephyr Co,zephyr.example,,,,,,,N/A
+A-309,Tallis Robotics,tallisrobotics.example,Manufacturing,320,UK,webinar,ops@tallisrobotics.example,,Existing customer - asked about adding a second team (expansion)
+A-310,Granite Manufacturing GmbH,granite-mfg.example,manufacturing,3100,DE,Event,g.weber@gmail.example,,badge scan from trade show; personal email
