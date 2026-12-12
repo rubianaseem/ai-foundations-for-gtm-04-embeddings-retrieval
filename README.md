@@ -82,12 +82,12 @@ More in [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md).
 2. [Prompts and structured output](https://github.com/rubianaseem/ai-foundations-for-gtm-02-prompts-structured-output)
 3. [Tools and function calling](https://github.com/rubianaseem/ai-foundations-for-gtm-03-tools-function-calling)
 4. Embeddings and retrieval (this lesson)
-5. Agents and loops (coming next)
+5. [Agents and loops](https://github.com/rubianaseem/ai-foundations-for-gtm-05-agents-loops)
 6. Evals for beginners (coming soon)
 7. Guardrails and human approval (coming soon)
 8. MCP for GTM (coming soon)
 
-Previous: [lesson 3](https://github.com/rubianaseem/ai-foundations-for-gtm-03-tools-function-calling). Next: lesson 5, Agents and loops (coming next). Series index: [lesson 1 README](https://github.com/rubianaseem/ai-foundations-for-gtm-01-what-an-llm-does#series-index).
+Previous: [lesson 3](https://github.com/rubianaseem/ai-foundations-for-gtm-03-tools-function-calling). Next: [lesson 5, Agents and loops](https://github.com/rubianaseem/ai-foundations-for-gtm-05-agents-loops). Series index: [lesson 1 README](https://github.com/rubianaseem/ai-foundations-for-gtm-01-what-an-llm-does#series-index).
 
 ## More
 
