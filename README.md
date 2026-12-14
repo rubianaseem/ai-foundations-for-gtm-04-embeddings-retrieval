@@ -83,7 +83,7 @@ More in [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md).
 3. [Tools and function calling](https://github.com/rubianaseem/ai-foundations-for-gtm-03-tools-function-calling)
 4. Embeddings and retrieval (this lesson)
 5. [Agents and loops](https://github.com/rubianaseem/ai-foundations-for-gtm-05-agents-loops)
-6. Evals for beginners (coming soon)
+6. [Evals for beginners](https://github.com/rubianaseem/ai-foundations-for-gtm-06-evals-for-beginners)
 7. Guardrails and human approval (coming soon)
 8. MCP for GTM (coming soon)
 
