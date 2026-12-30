@@ -1,3 +1,5 @@
+This project now lives in [ai-foundations-for-gtm](https://github.com/rubianaseem/ai-foundations-for-gtm/tree/main/04-embeddings-retrieval). This repository is archived and kept for history.
+
 # AI Foundations for GTM, Lesson 4: Embeddings and Retrieval
 
 **Find similar accounts and past deals, pull the right section of a nurture and routing playbook, and answer with citations or abstain. Messy CRM data, about five minutes, no API key.**
